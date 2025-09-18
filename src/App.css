@@ -1,0 +1,12 @@
+#root{
+  margin: 0 auto;
+}
+.logo-links{
+  display: flex;
+  gap:1.5rem;
+  justify-content: center;
+}
+button{
+  display: block;
+  margin: 0 auto;
+}
